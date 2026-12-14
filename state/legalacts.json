@@ -2,12 +2,12 @@
  "task": 0,
  "year_i": 6,
  "kind_i": 0,
- "n": 1,
+ "n": 1029,
  "misses": 0,
  "done_tasks": [],
  "pause_until": 0,
- "cycle_reqs": 46,
- "disc": 0,
+ "cycle_reqs": 1133,
+ "disc": 1,
  "blocked_runs": 0,
  "vlist": [
   [
@@ -23,5 +23,5 @@
    "05"
   ]
  ],
- "vi": 0
+ "vi": 1
 }
