@@ -1,26 +1,26 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-14 18:31 UTC",
+ "updated": "2026-12-14 18:37 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
    "label": "ОС Стара Загора",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
-   "decisions": 2713,
-   "other": 1376
+   "decisions": 2719,
+   "other": 1378
   },
   {
    "court": "os_vratsa",
    "label": "ОС Враца",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 28",
+   "decisions": 17,
+   "other": 6
   },
   {
    "court": "os_yambol",
@@ -219,8 +219,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 2713,
-   "other": 1376
+   "decisions": 2719,
+   "other": 1378
   },
   {
    "court": "os_vratsa",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 17,
+   "other": 6
   },
   {
    "court": "os_yambol",
