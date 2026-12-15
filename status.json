@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-15 16:32 UTC",
+ "updated": "2026-12-15 16:58 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -17,7 +17,7 @@
    "label": "ОС Враца",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2660,
    "other": 1796
@@ -27,10 +27,10 @@
    "label": "ОС Ямбол",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 368",
+   "decisions": 231,
+   "other": 44
   },
   {
    "court": "as_varna",
@@ -239,8 +239,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 231,
+   "other": 44
   },
   {
    "court": "as_varna",
