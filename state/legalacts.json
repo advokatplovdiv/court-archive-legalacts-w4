@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 1,
- "n": 190,
- "misses": 16,
+ "n": 355,
+ "misses": 11,
  "done_tasks": [
   "os_stara_zagora"
  ],
- "pause_until": 0,
- "cycle_reqs": 1053,
+ "pause_until": 1797346078.185606,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0
 }
