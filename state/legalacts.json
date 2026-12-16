@@ -1,8 +1,8 @@
 {
  "task": 3,
  "year_i": 1,
- "kind_i": 0,
- "n": 405,
+ "kind_i": 1,
+ "n": 24,
  "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
@@ -10,7 +10,7 @@
   "os_yambol"
  ],
  "pause_until": 0,
- "cycle_reqs": 332,
+ "cycle_reqs": 1059,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
