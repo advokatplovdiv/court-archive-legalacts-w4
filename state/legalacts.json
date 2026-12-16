@@ -14,12 +14,7 @@
  "cycle_reqs": 448,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   4,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
