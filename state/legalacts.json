@@ -11,10 +11,15 @@
   "as_varna"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 448,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
@@ -223,5 +228,5 @@
    "06"
   ]
  ],
- "vi": 8
+ "vi": 12
 }
