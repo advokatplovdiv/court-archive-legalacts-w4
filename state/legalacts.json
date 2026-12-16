@@ -1,15 +1,15 @@
 {
  "task": 2,
  "year_i": 5,
- "kind_i": 1,
- "n": 468,
- "misses": 36,
+ "kind_i": 2,
+ "n": 38,
+ "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa"
  ],
- "pause_until": 1797391154.1203408,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 368,
  "disc": 1,
  "blocked_runs": 0
 }
