@@ -10,14 +10,10 @@
   "os_yambol"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 243,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   0,
-   2018
-  ],
   [
    0,
    2017
@@ -95,6 +91,11 @@
     "probed": 0,
     "found_cases": 0,
     "acts": 0
+   },
+   "2018": {
+    "probed": 219,
+    "found_cases": 20,
+    "acts": 20
    }
   }
  }
