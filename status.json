@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-16 08:10 UTC",
+ "updated": "2026-12-16 08:37 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -9,8 +9,8 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
-   "decisions": 2778,
-   "other": 1395
+   "decisions": 2799,
+   "other": 1398
   },
   {
    "court": "os_vratsa",
@@ -63,8 +63,8 @@
    "other": 0
   },
   {
-   "court": "adms_gabrovo",
-   "label": "АдмС Габрово",
+   "court": "rs_burgas",
+   "label": "РС Бургас",
    "phase": 1,
    "years": "2020-2015",
    "state": "чака",
@@ -183,34 +183,14 @@
    "other": 0
   },
   {
-   "court": "rs_elena",
-   "label": "РС Елена",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_zlatograd",
-   "label": "РС Златоград",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
    "court": "os_stara_zagora",
    "label": "ОС Стара Загора",
    "phase": 2,
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 2778,
-   "other": 1395
+   "decisions": 2799,
+   "other": 1398
   },
   {
    "court": "os_vratsa",
@@ -265,6 +245,16 @@
   {
    "court": "adms_gabrovo",
    "label": "АдмС Габрово",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_burgas",
+   "label": "РС Бургас",
    "phase": 2,
    "years": "2014-2010",
    "state": "чака",
