@@ -1,6 +1,6 @@
 {
  "task": 4,
- "year_i": 4,
+ "year_i": 5,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -10,11 +10,16 @@
   "os_yambol",
   "as_varna"
  ],
- "pause_until": 1797454535.9236956,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 224,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2016
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
