@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-16 18:11 UTC",
+ "updated": "2026-12-16 18:14 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -38,9 +38,9 @@
    "phase": 1,
    "years": "2019-2015",
    "state": "върви",
-   "at": "2015 вид 09 № 111",
-   "decisions": 2573,
-   "other": 3900
+   "at": "2015 вид 09 № 141",
+   "decisions": 2587,
+   "other": 3911
   },
   {
    "court": "adms_sofia_oblast",
@@ -219,8 +219,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 2573,
-   "other": 3900
+   "decisions": 2587,
+   "other": 3911
   },
   {
    "court": "adms_sofia_oblast",
