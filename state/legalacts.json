@@ -16,10 +16,6 @@
  "gapq": [
   [
    2,
-   2020
-  ],
-  [
-   2,
    2019
   ],
   [
@@ -107,6 +103,13 @@
     "probed": 99,
     "found_cases": 3,
     "acts": 3
+   }
+  },
+  "os_yambol": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
