@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 3,
  "kind_i": 1,
- "n": 114,
- "misses": 0,
+ "n": 471,
+ "misses": 3,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
   "os_yambol"
  ],
  "pause_until": 0,
- "cycle_reqs": 577,
+ "cycle_reqs": 1362,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
