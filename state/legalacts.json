@@ -16,10 +16,6 @@
  "gapq": [
   [
    1,
-   2020
-  ],
-  [
-   1,
    2019
   ],
   [
@@ -99,6 +95,13 @@
     "probed": 196,
     "found_cases": 32,
     "acts": 32
+   }
+  },
+  "os_vratsa": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
