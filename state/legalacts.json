@@ -13,12 +13,7 @@
  "cycle_reqs": 332,
  "disc": 1,
  "blocked_runs": 0,
- "gapq": [
-  [
-   3,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
@@ -115,6 +110,13 @@
     "probed": 63,
     "found_cases": 3,
     "acts": 3
+   }
+  },
+  "as_varna": {
+   "2019": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
