@@ -2,7 +2,7 @@
  "task": 3,
  "year_i": 2,
  "kind_i": 1,
- "n": 307,
+ "n": 603,
  "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
@@ -10,7 +10,7 @@
   "os_yambol"
  ],
  "pause_until": 0,
- "cycle_reqs": 607,
+ "cycle_reqs": 1292,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
