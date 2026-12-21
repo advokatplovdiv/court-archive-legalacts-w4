@@ -2,8 +2,8 @@
  "task": 5,
  "year_i": 4,
  "kind_i": 0,
- "n": 2183,
- "misses": 0,
+ "n": 2509,
+ "misses": 70,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -12,7 +12,7 @@
   "adms_sofia_oblast"
  ],
  "pause_until": 0,
- "cycle_reqs": 557,
+ "cycle_reqs": 1304,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
