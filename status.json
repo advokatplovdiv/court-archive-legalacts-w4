@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-21 20:23 UTC",
+ "updated": "2026-12-21 20:54 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -58,9 +58,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 01 № 3153",
-   "decisions": 13807,
-   "other": 2933
+   "at": "2016 вид 01 № 3331",
+   "decisions": 13839,
+   "other": 2939
   },
   {
    "court": "rs_vratsa",
@@ -173,84 +173,14 @@
    "other": 0
   },
   {
-   "court": "os_stara_zagora",
-   "label": "ОС Стара Загора",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 2799,
-   "other": 1398
-  },
-  {
-   "court": "os_vratsa",
-   "label": "ОС Враца",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 2674,
-   "other": 1799
-  },
-  {
-   "court": "os_yambol",
-   "label": "ОС Ямбол",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1411,
-   "other": 1153
-  },
-  {
-   "court": "as_varna",
-   "label": "АС Варна",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 2860,
-   "other": 4217
-  },
-  {
-   "court": "adms_sofia_oblast",
-   "label": "АдмС София-област",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_shumen",
-   "label": "АдмС Шумен",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_gabrovo",
-   "label": "АдмС Габрово",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
    "court": "rs_burgas",
    "label": "РС Бургас",
    "phase": 2,
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 13807,
-   "other": 2933
+   "decisions": 13839,
+   "other": 2939
   },
   {
    "court": "rs_vratsa",
