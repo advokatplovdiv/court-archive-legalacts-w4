@@ -2,8 +2,8 @@
  "task": 5,
  "year_i": 5,
  "kind_i": 0,
- "n": 3213,
- "misses": 1,
+ "n": 3256,
+ "misses": 6,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
