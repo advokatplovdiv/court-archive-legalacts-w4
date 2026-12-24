@@ -1,19 +1,20 @@
 {
- "task": 5,
- "year_i": 6,
+ "task": 6,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 453,
+ "misses": 2,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
   "os_yambol",
   "as_varna",
-  "adms_sofia_oblast"
+  "adms_sofia_oblast",
+  "rs_burgas"
  ],
  "pause_until": 0,
- "cycle_reqs": 463,
- "disc": 0,
+ "cycle_reqs": 983,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
