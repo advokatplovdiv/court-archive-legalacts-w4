@@ -171,58 +171,6 @@
   "only_decisions": true
  },
  {
-  "court": "rs_gorna_oryahovitsa",
-  "label": "РС Горна Оряховица",
-  "code": "RC412",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 3670,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
-  "court": "rs_dimitrovgrad",
-  "label": "РС Димитровград",
-  "code": "RC561",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 2988,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
   "court": "rs_ihtiman",
   "label": "РС Ихтиман",
   "code": "RC184",
