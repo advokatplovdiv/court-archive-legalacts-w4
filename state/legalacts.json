@@ -1,9 +1,9 @@
 {
  "task": 8,
  "year_i": 0,
- "kind_i": 0,
- "n": 1007,
- "misses": 1,
+ "kind_i": 1,
+ "n": 21,
+ "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -14,8 +14,8 @@
   "rs_kyustendil",
   "rs_ihtiman"
  ],
- "pause_until": 0,
- "cycle_reqs": 996,
+ "pause_until": 1798433371.1871798,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
