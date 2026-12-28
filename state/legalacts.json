@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 150,
+ "misses": 1,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -11,11 +11,12 @@
   "as_varna",
   "adms_sofia_oblast",
   "rs_burgas",
-  "rs_kyustendil"
+  "rs_kyustendil",
+  "rs_ihtiman"
  ],
- "pause_until": 0,
- "cycle_reqs": 1222,
- "disc": 0,
+ "pause_until": 1798427954.927683,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
