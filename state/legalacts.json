@@ -18,12 +18,7 @@
  "cycle_reqs": 330,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   8,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
@@ -279,6 +274,11 @@
   },
   "rs_cherven_bryag": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
