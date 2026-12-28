@@ -1,8 +1,8 @@
 {
  "task": 8,
- "year_i": 4,
- "kind_i": 1,
- "n": 184,
+ "year_i": 5,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
@@ -15,10 +15,15 @@
   "rs_ihtiman"
  ],
  "pause_until": 0,
- "cycle_reqs": 473,
- "disc": 1,
+ "cycle_reqs": 1314,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2016
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
