@@ -1,9 +1,9 @@
 {
  "task": 9,
  "year_i": 2,
- "kind_i": 0,
- "n": 862,
- "misses": 25,
+ "kind_i": 1,
+ "n": 11,
+ "misses": 1,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -16,7 +16,7 @@
   "rs_cherven_bryag"
  ],
  "pause_until": 0,
- "cycle_reqs": 917,
+ "cycle_reqs": 1399,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
