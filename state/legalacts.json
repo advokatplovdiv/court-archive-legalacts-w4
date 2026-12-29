@@ -2,7 +2,7 @@
  "task": 9,
  "year_i": 3,
  "kind_i": 0,
- "n": 633,
+ "n": 803,
  "misses": 3,
  "done_tasks": [
   "os_stara_zagora",
@@ -15,8 +15,8 @@
   "rs_ihtiman",
   "rs_cherven_bryag"
  ],
- "pause_until": 1798555286.2653215,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 365,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
