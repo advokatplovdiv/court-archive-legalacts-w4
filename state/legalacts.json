@@ -2,8 +2,8 @@
  "task": 10,
  "year_i": 3,
  "kind_i": 0,
- "n": 121,
- "misses": 17,
+ "n": 305,
+ "misses": 8,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -16,8 +16,8 @@
   "rs_cherven_bryag",
   "rs_elhovo"
  ],
- "pause_until": 1798627161.3106194,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 389,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
