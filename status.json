@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2026-12-30 11:34 UTC",
+ "updated": "2026-12-30 12:06 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -108,8 +108,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 01 № 547",
-   "decisions": 631,
+   "at": "2017 вид 01 № 784",
+   "decisions": 661,
    "other": 0
   },
   {
@@ -229,7 +229,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 631,
+   "decisions": 661,
    "other": 0
   },
   {
