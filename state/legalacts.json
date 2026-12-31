@@ -2,8 +2,8 @@
  "task": 11,
  "year_i": 4,
  "kind_i": 0,
- "n": 234,
- "misses": 0,
+ "n": 348,
+ "misses": 7,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -17,8 +17,8 @@
   "rs_elhovo",
   "rs_popovo"
  ],
- "pause_until": 0,
- "cycle_reqs": 1152,
+ "pause_until": 1798703995.333692,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
