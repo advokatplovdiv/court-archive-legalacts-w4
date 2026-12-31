@@ -1,9 +1,9 @@
 {
  "task": 11,
- "year_i": 3,
- "kind_i": 1,
- "n": 224,
- "misses": 2,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -17,11 +17,16 @@
   "rs_elhovo",
   "rs_popovo"
  ],
- "pause_until": 1798698417.7518158,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 651,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2017
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_stara_zagora": {
