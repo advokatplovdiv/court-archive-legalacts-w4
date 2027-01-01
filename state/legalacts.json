@@ -1,9 +1,9 @@
 {
- "task": 13,
- "year_i": 6,
+ "task": 14,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 237,
+ "misses": 10,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -17,11 +17,12 @@
   "rs_elhovo",
   "rs_popovo",
   "rs_lukovit",
-  "rs_dulovo"
+  "rs_dulovo",
+  "rs_omurtag"
  ],
  "pause_until": 0,
- "cycle_reqs": 266,
- "disc": 0,
+ "cycle_reqs": 842,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
