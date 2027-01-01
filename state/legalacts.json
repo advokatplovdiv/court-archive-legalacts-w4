@@ -2,7 +2,7 @@
  "task": 14,
  "year_i": 0,
  "kind_i": 0,
- "n": 237,
+ "n": 441,
  "misses": 10,
  "done_tasks": [
   "os_stara_zagora",
@@ -21,7 +21,7 @@
   "rs_omurtag"
  ],
  "pause_until": 0,
- "cycle_reqs": 842,
+ "cycle_reqs": 1372,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
