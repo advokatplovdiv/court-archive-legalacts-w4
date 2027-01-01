@@ -2,8 +2,8 @@
  "task": 12,
  "year_i": 5,
  "kind_i": 0,
- "n": 203,
- "misses": 3,
+ "n": 455,
+ "misses": 1,
  "done_tasks": [
   "os_stara_zagora",
   "os_vratsa",
@@ -19,7 +19,7 @@
   "rs_lukovit"
  ],
  "pause_until": 0,
- "cycle_reqs": 410,
+ "cycle_reqs": 978,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
