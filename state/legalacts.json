@@ -1,8 +1,8 @@
 {
  "task": 13,
  "year_i": 1,
- "kind_i": 0,
- "n": 247,
+ "kind_i": 1,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_stara_zagora",
@@ -20,8 +20,8 @@
   "rs_dulovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 555,
- "disc": 1,
+ "cycle_reqs": 1366,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
