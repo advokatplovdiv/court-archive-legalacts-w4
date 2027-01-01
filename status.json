@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w4",
- "updated": "2027-01-01 01:31 UTC",
+ "updated": "2027-01-01 02:02 UTC",
  "tasks": [
   {
    "court": "os_stara_zagora",
@@ -9,6 +9,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2799,
    "other": 1398
   },
@@ -19,6 +20,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2674,
    "other": 1799
   },
@@ -29,6 +31,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1411,
    "other": 1153
   },
@@ -39,6 +42,7 @@
    "years": "2019-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2860,
    "other": 4217
   },
@@ -49,6 +53,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -59,6 +64,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 20063,
    "other": 3879
   },
@@ -69,6 +75,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4580,
    "other": 0
   },
@@ -79,6 +86,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2472,
    "other": 0
   },
@@ -89,6 +97,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2000,
    "other": 0
   },
@@ -99,6 +108,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1271,
    "other": 0
   },
@@ -109,6 +119,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1372,
    "other": 0
   },
@@ -119,6 +130,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 765,
    "other": 0
   },
@@ -128,8 +140,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 01 № 640",
-   "decisions": 990,
+   "at": "2015 вид 01 № 822",
+   "from": "",
+   "decisions": 1007,
    "other": 0
   },
   {
@@ -139,6 +152,7 @@
    "years": "2020-2015",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -149,6 +163,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 20063,
    "other": 3879
   },
@@ -159,6 +174,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -169,6 +185,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 4580,
    "other": 0
   },
@@ -179,6 +196,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -189,6 +207,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -199,6 +218,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2472,
    "other": 0
   },
@@ -209,6 +229,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2000,
    "other": 0
   },
@@ -219,6 +240,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1271,
    "other": 0
   },
@@ -229,6 +251,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1372,
    "other": 0
   },
@@ -239,6 +262,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 765,
    "other": 0
   },
@@ -249,7 +273,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 990,
+   "from": "",
+   "decisions": 1007,
    "other": 0
   },
   {
@@ -259,6 +284,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -269,6 +295,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -279,6 +306,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
